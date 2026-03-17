@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Learners</title>
+    <!-- ^ FontAwesome css -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- ^ bootstrap css -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- ^ my stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- ^ google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,600;1,600&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ^ favicon -->
+    <link rel="icon" href="./images/logo.png" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navbar-example">
+    <main>
+      <button id="goTopBtn" aria-label="Go to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+      <!-- ~ Start NavBar -->
+      <nav class="navbar navbar-expand-lg py-2 fixed-top">
+        <div class="container border-bottom border-2 border-black py-2">
+          <div class="log">
+            <a class="navbar-brand logo" href="#home">LEARNERS</a>
+            <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+              <path d="M10 30 Q40 0 100 20 T190 30 Q160 60 100 50 T10 30 Z" />
+            </svg>
+          </div>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNavDropdown"
+            aria-controls="navbarNavDropdown"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav m-auto mb-2">
+              <li class="nav-item me-2">
+                <a class="nav-link" href="#courses">Top Courses</a>
+              </li>
+              <li class="nav-item me-2">
+                <a class="nav-link" href="#platform">Platform</a>
+              </li>
+              <li class="nav-item me-2">
+                <a class="nav-link" href="#why">Why Us</a>
+              </li>
+              <li class="nav-item me-2">
+                <a class="nav-link" href="#teach">Teachers</a>
+              </li>
+              <li class="nav-item me-2">
+                <a class="nav-link" href="#packs">Packs</a>
+              </li>
+            </ul>
+            <div class="ms-lg-auto">
+              <button
+                type="button"
+                class="btn btn-dark rounded-pill px-4 py-2 fw-medium"
+              >
+                Sign Up
+              </button>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- ~ End NavBar -->
+      <!-- ~ Start Home Page -->
+      <header
+        id="home"
+        class="h-100 position-relative container text-center d-flex flex-column justify-content-center align-items-center"
+      >
+        <div class="text-head position-absolute d-none d-lg-block">
+          <h1 class="hero-title text-center">
+            <span class="fill text-uppercase">learners is the</span>
+            <span class="stroke text-uppercase" data-text="KEY OF SUCCESS"
+              >key of success</span
+            >
+          </h1>
+          <span class="stroke-bold text-uppercase">key of success</span>
+        </div>
+        <div class="phobe-text d-block d-lg-none">
+          <h1>Learner Is The Key Of Success</h1>
+        </div>
+        <div class="images mx-auto">
+          <img
+            class="w-100 img-fluid"
+            src="./images/header vector.png"
+            alt="students"
+          />
+        </div>
+        <div class="icons-top position-absolute d-none d-lg-block">
+          <i class="fa-solid icon-one fa-bacon fs-4"></i>
+          <i class="fa-solid icon-two fa-bacon fs-4"></i>
+          <i class="fa-solid icon-three fa-bacon fs-4"></i>
+        </div>
+        <div class="icons-bottom position-absolute d-none d-lg-block">
+          <i class="fa-solid icon-one fa-bacon fs-4"></i>
+          <i class="fa-solid icon-two fa-bacon fs-4"></i>
+          <i class="fa-solid icon-three fa-bacon fs-4"></i>
+        </div>
+      </header>
+      <!-- ~ End Home Page -->
+      <!-- ~ Search & Categories Section -->
+      <section class="search-categories py-5">
+        <div class="container">
+          <!-- Search Bar -->
+          <div class="search-wrapper mx-auto mb-5" style="max-width: 680px">
+            <form class="position-relative">
+              <input
+                type="search"
+                class="form-control search-input"
+                placeholder="Search Your Course"
+                aria-label="Search courses"
+              />
+              <button
+                type="submit"
+                class="btn search-btn position-absolute top-50 end-0 translate-middle-y"
+                aria-label="Search"
+              >
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </form>
+          </div>
+          <!-- Categories Chips -->
+          <div
+            class="categories d-flex flex-wrap justify-content-center gap-3 gap-md-4"
+          >
+            <span class="category-chip">Freelancing Courses</span>
+            <span class="category-chip">Ielts Course</span>
+            <span class="category-chip">Language Courses</span>
+            <span class="category-chip">Skills & IT Courses</span>
+            <span class="category-chip">Creative Courses</span>
+            <span class="category-chip">Health & Media</span>
+          </div>
+        </div>
+      </section>
+      <!-- ~ Search & Categories Section -->
+      <section class="statistic container">
+        <div class="container mx-auto text-center row g-4">
+          <div class="one col-12 col-md-6 col-lg-3">
+            <h3>25 Lakh+</h3>
+            <p>Students</p>
+          </div>
+          <div class="two col-12 col-md-6 col-lg-3">
+            <h3>10 Lakh+</h3>
+            <p>App Download</p>
+          </div>
+          <div class="four col-12 col-md-6 col-lg-3">
+            <h3>24,000+</h3>
+            <p>Learning Content</p>
+          </div>
+          <div class="five col-12 col-md-6 col-lg-3">
+            <h3>50+</h3>
+            <p>Mentors</p>
+          </div>
+        </div>
+      </section>
+      <!-- ~ start pop-course -->
+      <section class="pop-course container" id="courses">
+        <header
+          class="d-flex justify-content-between align-items-center mt-5 mb-2 py-2 border-bottom border-2 border-black"
+        >
+          <h2 class="fw-medium">Popular Courses</h2>
+          <p class="fw-bolder fs-5 md-fs-4 lg-fs-3">
+            Most Popular Courses On Our Website
+          </p>
+        </header>
+        <div class="pop-three-course my-4 row g-5 mx-auto">
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="inner container one">
+              <div class="image">
+                <img src="./images/instructor-1.png" class="img-fluid" alt="" />
+              </div>
+              <h3>Freelace Course</h3>
+              <div class="d-flex justify-content-between align-items-center">
+                <p><i class="fa-solid fa-graduation-cap"></i> 1,623 Students</p>
+                <p><i class="fa-solid fa-message"></i> 81,000 Reviews</p>
+                <p><i class="fa-solid fa-stopwatch"></i> 2:12:00 Hours</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="inner container two">
+              <div class="image">
+                <img src="./images/instructor-2.png" class="img-fluid" alt="" />
+              </div>
+              <h3>Creative Course</h3>
+              <div class="d-flex justify-content-between align-items-center">
+                <p><i class="fa-solid fa-graduation-cap"></i> 1,623 Students</p>
+                <p><i class="fa-solid fa-message"></i> 81,000 Reviews</p>
+                <p><i class="fa-solid fa-stopwatch"></i> 2:12:00 Hours</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="inner container three">
+              <div class="image">
+                <img src="./images/instructor-3.png" class="img-fluid" alt="" />
+              </div>
+              <h3>Public Health</h3>
+              <div class="d-flex justify-content-between align-items-center">
+                <p><i class="fa-solid fa-graduation-cap"></i> 1,623 Students</p>
+                <p><i class="fa-solid fa-message"></i> 81,000 Reviews</p>
+                <p><i class="fa-solid fa-stopwatch"></i> 2:12:00 Hours</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ~ end pop-course -->
+      <!-- ~ start our platform -->
+      <section class="our-platform" id="platform">
+        <header
+          class="container d-flex justify-content-between align-items-center mt-5 mb-2 py-2 border-bottom border-2 border-black"
+        >
+          <h2 class="fw-medium">Our Platform</h2>
+          <p class="fw-bolder fs-5">Platform That Offer Learning Courses</p>
+        </header>
+        <div class="platform-content container my-5">
+          <div class="row align-items-center g-5">
+            <!-- Left: laptop image -->
+            <div class="col-12 col-lg-5">
+              <div class="platform-img-wrap">
+                <img
+                  src="./images/labtop.jpg"
+                  alt="Join us online"
+                  class="img-fluid w-100"
+                />
+              </div>
+            </div>
+            <!-- Right: text + stats + button -->
+            <div class="col-12 col-lg-7">
+              <h3 class="platform-heading mb-3">Meet The Requirement</h3>
+              <p class="platform-desc mb-4">
+                Meet The Requirement Of The Ultramodern Pupil And Drive Issues
+                With A Pupil Engagement Platform
+              </p>
+              <div class="platform-stats row g-3 mb-5">
+                <div class="col-6 d-flex align-items-center gap-2">
+                  <div class="stat-icon one">
+                    <i class="fa-solid fa-book"></i>
+                  </div>
+                  <span>500+ Courses</span>
+                </div>
+                <div class="col-6 d-flex align-items-center gap-2">
+                  <div class="stat-icon two">
+                    <i class="fa-solid fa-video"></i>
+                  </div>
+                  <span>100+ Free Videos</span>
+                </div>
+                <div class="col-6 d-flex align-items-center gap-2">
+                  <div class="stat-icon three">
+                    <i class="fa-solid fa-pencil"></i>
+                  </div>
+                  <span>4K+ Lessons</span>
+                </div>
+                <div class="col-6 d-flex align-items-center gap-2">
+                  <div class="stat-icon four">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                  </div>
+                  <span>50+ Qualified Teachers</span>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="btn btn-platform rounded-3 px-5 py-3"
+              >
+                Explore Courses
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ~ end our platform -->
+      <!-- ~ start why-us -->
+      <section class="why-us container" id="why">
+        <header
+          class="container d-flex justify-content-between align-items-center mt-5 mb-2 py-2 border-bottom border-2 border-black"
+        >
+          <h2 class="fw-medium">We Are Different</h2>
+          <p class="fw-bolder fs-5">
+            What Makes Us Different From Others And What Is Our Specialty?
+          </p>
+        </header>
+
+        <div class="why-cards row g-4 my-5">
+          <!-- Card 1 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="why-card">
+              <div class="why-icon-wrap why-yellow">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <h4 class="why-title">Best Tutors</h4>
+              <p class="why-desc">
+                The best tutor is someone who can connect with their students
+                and motivate them to achieve their goals. They have a deep
+                understanding of the subject matter and can explain....
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="why-card">
+              <div class="why-icon-wrap why-pink">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h4 class="why-title">Best Curriculum</h4>
+              <p class="why-desc">
+                The best curriculum is one that is well-designed, comprehensive,
+                and flexible. It should provide a solid foundation of knowledge
+                and skills, while also allowing for exploration and
+                creativity....
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="why-card">
+              <div class="why-icon-wrap why-green">
+                <i class="fa-solid fa-certificate"></i>
+              </div>
+              <h4 class="why-title">Certificate</h4>
+              <p class="why-desc">
+                Certificate programs in creative thinking can provide
+                individuals with the knowledge and skills needed to generate
+                innovative solutions, challenge assumptions, and drive
+                positive....
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="why-card">
+              <div class="why-icon-wrap why-blue">
+                <i class="fa-solid fa-lightbulb"></i>
+              </div>
+              <h4 class="why-title">Creative Thinking</h4>
+              <p class="why-desc">
+                Creative thinking is an essential skill that allows individuals
+                to generate innovative ideas, solve complex problems, and think
+                outside of the box. Certificate programs that focus....
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ~ end why-us -->
+      <!-- ~ start our mentor -->
+      <section class="our-mentor container" id="teach">
+        <header
+          class="container d-flex justify-content-between align-items-center mt-5 mb-2 py-2 border-bottom border-2 border-black"
+        >
+          <h2 class="fw-medium">Our Best Teacher</h2>
+          <p class="fw-bolder fs-5">
+            We Have The Best Mentor To Guide You &amp; Help You Become Your Best
+          </p>
+        </header>
+
+        <div class="mentor-grid row g-4 my-5">
+          <!-- Card 1 — pink -->
+          <div class="col-12 col-lg-6">
+            <div class="mentor-card mentor-yellow">
+              <div class="mentor-img-wrap mentor-img-white">
+                <img src="./images/best1.png" alt="Cody Fisher" />
+              </div>
+              <div class="mentor-info">
+                <h4 class="mentor-name">Cody Fisher</h4>
+                <p class="mentor-school">Teacher At Saint Joseph</p>
+                <p class="mentor-bio">
+                  I recently completed the Language Teacher Course and it was an
+                  incredible experience. The course provided me with the
+                  necessary tools and techniques to become a successful language
+                  teacher....
+                </p>
+                <div class="mentor-footer">
+                  <span class="mentor-role">Language Teacher</span>
+                  <div class="mentor-socials">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fa-brands fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fa-brands fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 — yellow -->
+          <div class="col-12 col-lg-6">
+            <div class="mentor-card mentor-green">
+              <div class="mentor-img-wrap mentor-img-blue">
+                <img src="./images/best2.png" alt="Darlene Robertson" />
+              </div>
+              <div class="mentor-info">
+                <h4 class="mentor-name">Darlene Robertson</h4>
+                <p class="mentor-school">Teacher Laboratory</p>
+                <p class="mentor-bio">
+                  A freelance teacher is an educator who works independently and
+                  is not affiliated with a traditional educational institution
+                  or organization. Instead, they offer their teaching services
+                  on a freelance basis...
+                </p>
+                <div class="mentor-footer">
+                  <span class="mentor-role">Freelance Teacher</span>
+                  <div class="mentor-socials">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fa-brands fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fa-brands fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 — blue -->
+          <div class="col-12 col-lg-6">
+            <div class="mentor-card mentor-blue">
+              <div class="mentor-img-wrap mentor-img-pink">
+                <img src="./images/best3.png" alt="Arlene Maccoy" />
+              </div>
+              <div class="mentor-info">
+                <h4 class="mentor-name">Arlene Maccoy</h4>
+                <p class="mentor-school">Teacher At Model College</p>
+                <p class="mentor-bio">
+                  A skill teacher is an educator who specializes in teaching
+                  practical skills that can be used in a professional or
+                  personal setting. These skills can range from vocational
+                  training....
+                </p>
+                <div class="mentor-footer">
+                  <span class="mentor-role">IT &amp; Skills Teacher</span>
+                  <div class="mentor-socials">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fa-brands fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fa-brands fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 — green -->
+          <div class="col-12 col-lg-6">
+            <div class="mentor-card mentor-pink">
+              <div class="mentor-img-wrap mentor-img-yellow">
+                <img src="./images/best4.png" alt="Wade Warren" />
+              </div>
+              <div class="mentor-info">
+                <h4 class="mentor-name">Wade Warren</h4>
+                <p class="mentor-school">Teacher At Morning Glory</p>
+                <p class="mentor-bio">
+                  An innovative and creative teacher is an educator who
+                  approaches teaching with a unique and imaginative perspective.
+                  They strive to engage their students in meaningful and
+                  memorable ways....
+                </p>
+                <div class="mentor-footer">
+                  <span class="mentor-role">Creative Teacher</span>
+                  <div class="mentor-socials">
+                    <a href="#" aria-label="Facebook"
+                      ><i class="fa-brands fa-facebook-f"></i
+                    ></a>
+                    <a href="#" aria-label="Instagram"
+                      ><i class="fa-brands fa-instagram"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- More Mentors button -->
+        <div class="text-center mb-5">
+          <button type="button" class="btn btn-mentor-more px-5 py-3">
+            More Mentors
+          </button>
+        </div>
+      </section>
+      <!-- ~ end our mentor -->
+      <!-- ~ start our Price -->
+      <section class="our-price container" id="packs">
+        <header
+          class="container d-flex justify-content-between align-items-center mt-5 mb-2 py-2 border-bottom border-2 border-black"
+        >
+          <h2 class="fw-medium">Our Pricing</h2>
+          <p class="fw-bolder fs-5">
+            We Prepare A Very Reasonable Pricing Pack For You
+          </p>
+        </header>
+
+        <div class="price-grid row g-0 my-5">
+          <!-- Basic Pack -->
+          <div class="col-12 col-md-4">
+            <div class="price-card">
+              <h3 class="price-plan-name">Basic Pack</h3>
+              <hr class="price-divider" />
+              <ul class="price-features list-unstyled">
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Hd Video Lessons
+                  &amp; Tutorial
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Official Exam
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 100 Practice
+                  Questions
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Free Book
+                </li>
+                <li class="feature-no">
+                  <i class="fa-solid fa-circle-xmark"></i> Practice Quizzes
+                  &amp; Assignment
+                </li>
+                <li class="feature-no">
+                  <i class="fa-solid fa-circle-xmark"></i> In Depth Explanations
+                </li>
+                <li class="feature-no">
+                  <i class="fa-solid fa-circle-xmark"></i> Personal Instructor
+                  Assistance
+                </li>
+              </ul>
+              <div class="price-footer">
+                <button type="button" class="btn btn-price-outline">
+                  Purchase
+                </button>
+                <p class="price-amount">$100<span>/Month</span></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Starter Pack — highlighted -->
+          <div class="col-12 col-md-4">
+            <div class="price-card price-card--featured">
+              <h3 class="price-plan-name">Starter Pack</h3>
+              <hr class="price-divider" />
+              <ul class="price-features list-unstyled">
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Hd Video Lessons
+                  &amp; Tutorial
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Official Exam
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 100 Practice
+                  Questions
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Free Book
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Practice Quizzes
+                  &amp; Assignment
+                </li>
+                <li class="feature-no">
+                  <i class="fa-solid fa-circle-xmark"></i> In Depth Explanations
+                </li>
+                <li class="feature-no">
+                  <i class="fa-solid fa-circle-xmark"></i> Personal Instructor
+                  Assistance
+                </li>
+              </ul>
+              <div class="price-footer">
+                <button type="button" class="btn btn-price-filled">
+                  Purchase
+                </button>
+                <p class="price-amount">$200<span>/Month</span></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Premium Pack -->
+          <div class="col-12 col-md-4">
+            <div class="price-card">
+              <h3 class="price-plan-name">Premium Pack</h3>
+              <hr class="price-divider" />
+              <ul class="price-features list-unstyled">
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Hd Video Lessons
+                  &amp; Tutorial
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Official Exam
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 100 Practice
+                  Questions
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> 1 Free Book
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Practice Quizzes
+                  &amp; Assignment
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> In Depth Explanations
+                </li>
+                <li class="feature-yes">
+                  <i class="fa-solid fa-circle-check"></i> Personal Instructor
+                  Assistance
+                </li>
+              </ul>
+              <div class="price-footer">
+                <button type="button" class="btn btn-price-outline">
+                  Purchase
+                </button>
+                <p class="price-amount">$300<span>/Month</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ~ end our Price -->
+      <!-- Footer -->
+      <footer class="footer bg-footer text-dark py-5">
+        <div class="container">
+          <div class="row g-5">
+            <!-- Column 1: Educational -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">Educational</h5>
+              <p class="footer-copyright mt-3 mb-0">Copyright©2023 Ratul</p>
+            </div>
+
+            <!-- Column 2: About -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">About</h5>
+              <ul class="footer-links list-unstyled mt-3">
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 3: Quick Link -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">Quick Link</h5>
+              <ul class="footer-links list-unstyled mt-3">
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Linkedin</a></li>
+                <li><a href="#">Pinterest</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 4: Our Service -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">Our Service</h5>
+              <ul class="footer-links list-unstyled mt-3">
+                <li><a href="#">Freelancing Courses</a></li>
+                <li><a href="#">Language Courses</a></li>
+                <li><a href="#">Skills & IT Courses</a></li>
+                <li><a href="#">Creative Courses</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 5: Company -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">Company</h5>
+              <ul class="footer-links list-unstyled mt-3">
+                <li><a href="#">Coursera</a></li>
+                <li><a href="#">Udemy</a></li>
+                <li><a href="#">Duolingo</a></li>
+                <li><a href="#">Skillshare</a></li>
+              </ul>
+            </div>
+
+            <!-- Column 6: Policy -->
+            <div class="col-lg-2 col-md-4 col-6">
+              <h5 class="footer-title">Policy</h5>
+              <ul class="footer-links list-unstyled mt-3">
+                <li><a href="#">Return Policy</a></li>
+                <li><a href="#">Terms & Condition</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bottom Section -->
+          <div
+            class="footer-bottom mt-5 pt-4 border-top border-secondary-subtle text-center text-md-start"
+          >
+            <div class="row align-items-center">
+              <div class="col-md-6 mb-3 mb-md-0">
+                <p class="mb-0">
+                  Design By <br class="d-md-none" />
+                  <strong>Dana Mahmoud</strong>
+                </p>
+              </div>
+              <div class="col-md-6 text-md-end">
+                <p class="mb-2">
+                  Email:
+                  <a href="mailto:ratulmd28@gmail.com" class="text-dark"
+                    >dana.madny@gmail.com</a
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ^ FontAwesome js -->
+    <script src="./js/all.min.js"></script>
+    <!-- ^ bootstrap js -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <!-- ^js file -->
+    <script src="./js/index.js"></script>
+  </body>
+</html>
